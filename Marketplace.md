@@ -1,0 +1,1 @@
+The marketplace contract take care of the transaction.
