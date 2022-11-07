@@ -8,5 +8,7 @@ The marketplace contract take care of the transaction.
 
 `dataPurchase` pay to get access to the data
 
+`dataAccess` provide the data to the buyer
+
 `dataSale` send Scisets token to seller of the data from data access purchase
 
