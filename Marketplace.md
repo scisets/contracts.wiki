@@ -4,3 +4,9 @@ The marketplace contract take care of the transaction.
 
 `MarketPlace.sol` is a marketplace contract that creates NFT for uploaded paper, and put it on market. In particular, there are two ways that transaction happen in our marketplace. First, the standard transfer of ownership of (ERC1155) NFT. Second, the access of data. In particular, in the latter, when a buyer tries to get access to the data affiliated with some NFT in our marketplace, he does not pay to own the NFT. 
 
+`createMarketItem` mint ERC1155 tokens, and create it as an item on market to be tradable. 
+
+`dataPurchase` pay to get access to the data
+
+`dataSale` send Scisets token to seller of the data from data access purchase
+
